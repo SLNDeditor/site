@@ -14,6 +14,8 @@ description: |-
 source: https://www.zaliasekai.net/article-rencontres-avec-l-auteure-116152027.html
 ---
 
+![](/blog-media/dQMVnaNrsYwz.jpg)
+
 **RENCONTRE** _le 22 octobre 2021_ au Salon de la poésie à Paris 
 
 **RENCONTRE** _le 3 novembre 2010_ à l'ACB Paris 37bis rue des Maronites 75020 Paris 
