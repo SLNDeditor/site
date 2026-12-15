@@ -15,7 +15,7 @@ source: https://www.zaliasekai.net/article-presentation-de-l-auteure-121430264.h
 **Zalia SEKAÏ**
 
 -   **Juriste et chercheure indépendante**
--   **Auteure d'articles de recherche, d'articles journalistiques, de pièces de théâtre, de clips vidéo, de romans.**
+-   **Auteure d'articles de recherche, d'articles journalistiques, de pièces de théâtre, de clips vidéo, de romans, d'essai.**
 
          **J'explore différents moyens d'expression dans le dessein d'interroger les multiples formes de domination.**
 
