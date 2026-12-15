@@ -21,9 +21,9 @@ source: https://www.zaliasekai.net/article-presentation-de-l-auteure-121430264.h
 
         **J'interroge, entre autres :** 
 
-        **- les systèmes de domination linguistique à partir de l'oeuvre de Kateb Yacine**
+        **- les systèmes de domination linguistique à partir de l’œuvre de Kateb Yacine**
 
-        **- les systèmes de domination des femmes à partir de l'oeuvre de Marc Garanger**
+        **- les systèmes de domination des femmes à partir de l’œuvre de Marc Garanger**
 
         **- les systèmes de domination des étrangers...**
 
