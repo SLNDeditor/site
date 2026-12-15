@@ -11,6 +11,6 @@ lead: le jeudi 25 septembre 2025 à 18 h 30, 3 quai de la Tournelle, Paris 5ᵉ
 description: Zalia Sékaï présente « Algériennes surexposées, Marc Garanger dans la guerre d'Algérie » chez Maisonneuve et Larose / hémisphères éditions.
 ---
 
-Présentation par **Zalia Sékaï** de _**Algériennes surexposées, Marc Garanger dans la guerre d'Algérie**_ (éditions Hémisphères / Maisonneuve et Larose).
+Présentation par **Zalia Sékaï** de **_ALGÉRIENNES SUREXPOSÉES, Marc Garanger dans la guerre d'Algérie_**.
 
 Dans le cadre de l'exposition **Marc Garanger**, présentée par Martin Garanger du 25 septembre au 15 octobre 2025, du lundi au vendredi de 14 h à 17 h.
