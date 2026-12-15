@@ -1,5 +1,5 @@
 ---
-title: Présentation de « Algériennes surexposées »
+title: Présentation de l'ouvrage "Algériennes surexposées"
 category: actualites
 menu: null
 heroImage: /blog-media/dQMVnaNrsYwz.jpg
