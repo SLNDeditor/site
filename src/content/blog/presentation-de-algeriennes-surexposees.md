@@ -1,5 +1,5 @@
 ---
-title: Présentation de l'ouvrage "Algériennes surexposées"
+title: Éditions Hémisphères, Maisonneuve & Larose
 category: actualites
 menu: null
 heroImage: /blog-media/dQMVnaNrsYwz.jpg
