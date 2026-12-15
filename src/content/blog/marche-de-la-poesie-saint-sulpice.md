@@ -11,7 +11,7 @@ lead: le vendredi 22 octobre 2021 à 17 h, place Saint-Sulpice, 75006 Paris
 description: Zalia Sékaï et Painterman sur le stand des éditions Al Dante, au marché de la poésie, place Saint-Sulpice.
 ---
 
-**RENCONTRE** au salon de la poésie à Paris.
+**RENCONTRE** au marché de la poésie à Paris.
 
 La revue _Attaque_, la revue _NADA_, **Zalia Sékaï** et **Painterman** attendront l'Algérie sur le stand des **éditions Al Dante** — _action non alignée # 23_, théâtre des opérations non visibles non cachées.
 
