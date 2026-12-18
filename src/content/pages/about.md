@@ -7,7 +7,7 @@ heroImage: ''
 
 **Zalia SEKAÏ**
 
--   **Chercheuse indépendante et juriste. Auteure d'articles de recherche, d'articles journalistiques, de pièces de théâtre, de clips vidéo, de romans.**
+* **Chercheuse indépendante et juriste. Auteure d'articles de recherche, d'articles journalistiques, de pièces de théâtre, de clips vidéo, de romans.**
 
     **J'explore différents moyens d'expression dans le dessein d'interroger les multiples formes de domination.**
 
@@ -17,7 +17,7 @@ heroImage: ''
     - les systèmes de domination des femmes à partir de l'oeuvre de Marc Garanger
     - les systèmes de domination des étrangers...
 
-**Vous pouvez me contacter à l'adresse suivante :**
+* **Vous pouvez me contacter à l'adresse suivante :**
 
 zalia.sENLEV@outlook.fr
 
