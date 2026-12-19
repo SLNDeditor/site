@@ -17,7 +17,7 @@ heroImage: ''
     - les systèmes de domination des femmes à partir de l'oeuvre de Marc Garanger
     - les systèmes de domination des étrangers...
 
-* **Vous pouvez me contacter à l'adresse suivante :**
+- **Vous pouvez me contacter à l'adresse suivante :**
 
 zalia.sENLEV@outlook.fr
 
